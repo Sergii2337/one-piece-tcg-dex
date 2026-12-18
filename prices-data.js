@@ -1,7 +1,7 @@
 // Precios de Cardmarket por carta (incluidas versiones alternativas).
 // Generado automáticamente con tools/update_prices.py — no editar a mano.
 
-const ONE_PIECE_PRICES_META = {"source": "Cardmarket Price Guide (One Piece)", "priceGuideDate": "2026-12-18T02:42:34+0100", "generatedAt": "2026-12-18T05:46:01"};
+const ONE_PIECE_PRICES_META = {"source": "Cardmarket Price Guide (One Piece)", "priceGuideDate": "2026-12-18T02:42:34+0100", "generatedAt": "2026-12-18T13:12:07"};
 
 const ONE_PIECE_MKM_EXPANSIONS = {"5229": "Romance Dawn", "5230": "Promos", "5237": "Starter Deck: Straw Hat Crew", "5238": "Starter Deck: Worst Generation", "5239": "Starter Deck: The Seven Warlords of the Sea", "5240": "Starter Deck: Animal Kingdom Pirates", "5244": "One Piece Products", "5255": "Starter Deck: ONE PIECE FILM edition", "5262": "Special Tournament Promos", "5263": "Paramount War", "5265": "Starter Deck: Absolute Justice", "5267": "Premium Bandai Products", "5300": "Promos: Paramount War", "5302": "Reprints", "5303": "Unnumbered Promos", "5312": "Judge Promos", "5364": "Pillars of Strength", "5365": "Kingdoms of Intrigue", "5366": "Starter Deck: Monkey.D.Luffy", "5367": "Starter Deck: Yamato", "5377": "Starter Deck: Big Mom Pirates", "5380": "Ultra Deck: The Three Captains", "5413": "Promos: Pillars of Strength", "5426": "Awakening of the New Era", "5427": "Starter Deck: Uta", "5486": "Promos: Kingdoms of Intrigue", "5524": "Wings of the Captain", "5565": "Promos: Awakening of the New Era", "5585": "Memorial Collection", "5586": "500 Years into the Future", "5593": "Starter Deck: Zoro & Sanji", "5595": "Ultra Deck: The Three Brothers", "5610": "Two Legends", "5611": "Starter Deck: 3D2Y", "5622": "Promos: Wings of the Captain", "5624": "Romance Dawn (Pre-Errata)", "5747": "Starter Deck: Edward.Newgate", "5748": "Starter Deck: Green Uta", "5749": "Starter Deck: Donquixote Doflamingo", "5750": "Starter Deck: Purple Monkey.D.Luffy", "5751": "Starter Deck: Smoker", "5752": "Starter Deck: Charlotte Katakuri", "5755": "Emperors in the New World", "5803": "Promos: 500 Years into the Future", "5805": "The Best", "5896": "Promos: Two Legends", "5974": "Royal Blood", "5979": "Promos: Emperors in the New World", "5998": "Starter Deck: EX Gear 5", "6028": "Anime 25th Collection", "6033": "A Fist of Divine Speed", "6090": "Promos: Royal Blood", "6147": "Starter Deck: Green Yellow Yamato", "6148": "Starter Deck: Black Marshall.D.Teach", "6149": "Starter Deck: Purple Black Monkey.D.Luffy", "6150": "Starter Deck: Blue Buggy", "6151": "Starter Deck: Green Jewelry Bonney", "6152": "Starter Deck: Red Shanks", "6160": "Promos: A Fist of Divine Speed", "6186": "Legacy of the Master", "6187": "Carrying on his Will", "6242": "The Best Vol.2", "6264": "Promos: Legacy of the Master", "6270": "Starter Deck: EX Ace & Newgate", "6338": "Learn Together Deck Set 01", "6372": "Promos: Carrying on his Will", "6432": "The Azure Sea's Seven", "6444": "Starter Deck: Egghead", "6446": "Promos: The Azure Sea's Seven", "6449": "Heroines Edition", "6456": "Adventure on Kami’s Island", "6457": "The Time of Battle", "6492": "The World’s Strongest Warriors", "6498": "Mini Promo Cards", "6501": "Demo Decks", "6552": "Promos: Adventure on Kami’s Island", "6562": "Heroines Edition Vol.2", "6608": "Starter Deck: EX Luffy & Ace", "6609": "Promos: The Time of Battle", "6645": "Starter Deck: Yellow Eustass \"Captain\" Kid", "6646": "Starter Deck: Red/Black Sabo", "6647": "Starter Deck: Purple Charlotte Katakuri", "6648": "Starter Deck: Blue Kuzan", "6649": "Starter Deck: Green Roronoa Zoro", "6650": "Starter Deck: Red Monkey.D.Luffy", "6677": "Store Tournament Promos", "6684": "Winner Cards", "6707": "Promos: The World’s Strongest Warriors", "6770": "Set Sail Deck Set"};
 
@@ -4722,6 +4722,40 @@ const ONE_PIECE_PRICES_DB = {
   "ST36-003": {"mkmId": 900580, "exp": 6645, "mkm": 0.47, "low": 0.15, "avg7": 0.42},
   "ST36-004": {"mkmId": 900581, "exp": 6645, "mkm": 0.08, "low": 0.02, "avg7": 0.11},
   "ST36-005": {"mkmId": 900582, "exp": 6645, "mkm": 1.55, "low": 0.85, "avg7": 1.66},
+  "ST37-001": {"mkmId": 928817, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-002": {"mkmId": 928818, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-003": {"mkmId": 928819, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-004": {"mkmId": 928820, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-005": {"mkmId": 928821, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-006": {"mkmId": 928822, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-007": {"mkmId": 928823, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-008": {"mkmId": 928824, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-009": {"mkmId": 928825, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-010": {"mkmId": 928826, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-011": {"mkmId": 928827, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-012": {"mkmId": 928828, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-013": {"mkmId": 928829, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-014": {"mkmId": 928830, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-015": {"mkmId": 928831, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-016": {"mkmId": 928832, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST37-017": {"mkmId": 928833, "exp": 7006, "mkm": null, "low": null, "avg7": null},
+  "ST38-001": {"mkmId": 928834, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-002": {"mkmId": 928835, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-003": {"mkmId": 928836, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-004": {"mkmId": 928837, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-005": {"mkmId": 928838, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-006": {"mkmId": 928839, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-007": {"mkmId": 928840, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-008": {"mkmId": 928841, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-009": {"mkmId": 928842, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-010": {"mkmId": 928843, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-011": {"mkmId": 928844, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-012": {"mkmId": 928845, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-013": {"mkmId": 928846, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-014": {"mkmId": 928847, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-015": {"mkmId": 928848, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-016": {"mkmId": 928849, "exp": 7005, "mkm": null, "low": null, "avg7": null},
+  "ST38-017": {"mkmId": 928850, "exp": 7005, "mkm": null, "low": null, "avg7": null},
 };
 
 if (typeof window !== 'undefined') {
