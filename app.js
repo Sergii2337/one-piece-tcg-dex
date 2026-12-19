@@ -461,6 +461,30 @@ class OnePieceApp {
     };
   }
 
+  // Desplegable de Starter Decks generado a partir de los datos (no hay que tocar el HTML
+  // cuando sale un ST nuevo)
+  renderStarterDeckOptions() {
+    const select = this.dom.starterDeckSelect;
+    if (!select || typeof getStarterDeckList !== 'function') return;
+    const decks = getStarterDeckList();
+    if (!decks.length) return;
+    const current = select.value;
+    const first = decks[0].code;
+    const last = decks[decks.length - 1].code;
+    select.innerHTML = '';
+    const placeholder = document.createElement('option');
+    placeholder.value = '';
+    placeholder.textContent = `-- Elige un Starter Deck (${first} - ${last}) --`;
+    select.appendChild(placeholder);
+    decks.forEach(deck => {
+      const opt = document.createElement('option');
+      opt.value = deck.code;
+      opt.textContent = `${deck.code.replace(/^ST/, 'ST-')}${deck.name ? ': ' + deck.name : ''}`;
+      select.appendChild(opt);
+    });
+    select.value = current;
+  }
+
   setupCardsDbSyncListeners() {
     window.addEventListener('cards-db-syncing', () => {
       if (this.dom.btnDbSync) {
@@ -479,6 +503,8 @@ class OnePieceApp {
       if (e.detail && e.detail.newCards > 0) {
         this.showToast(`✨ Base de datos actualizada: +${e.detail.newCards} cartas nuevas`);
       }
+      // Starter Decks nuevos que hayan llegado con la sincronización
+      this.renderStarterDeckOptions();
       // Volver a pintar el álbum: las versiones alternativas ya tienen datos y código V.n
       this.renderAlbum();
       if (this.currentSearchMode === 'search' && this.lastCardSearchQuery) {
@@ -791,6 +817,7 @@ class OnePieceApp {
     });
 
     // Scanner / Búsqueda Manual
+    this.renderStarterDeckOptions();
     if (this.dom.starterDeckSelect) {
       this.dom.starterDeckSelect.addEventListener('change', (e) => {
         const stCode = e.target.value;

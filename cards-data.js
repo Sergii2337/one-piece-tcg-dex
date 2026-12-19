@@ -26910,7 +26910,9 @@ const STARTER_DECKS_META = {
   "ST33": { code: "ST33", name: "BLUE Kuzan", color: "Blue", traits: "Navy / Former Navy" },
   "ST34": { code: "ST34", name: "PURPLE Charlotte Katakuri", color: "Purple", traits: "Big Mom Pirates" },
   "ST35": { code: "ST35", name: "RED/BLACK Sabo", color: "Red/Black", traits: "Revolutionary Army / Dressrosa" },
-  "ST36": { code: "ST36", name: "YELLOW Eustass \"Captain\" Kid", color: "Yellow", traits: "Supernovas / Kid Pirates" }
+  "ST36": { code: "ST36", name: "YELLOW Eustass \"Captain\" Kid", color: "Yellow", traits: "Supernovas / Kid Pirates" },
+  "ST37": { code: "ST37", name: "The Desert Princess and the Pirates", color: "Red/Blue", traits: "Straw Hat Crew / Alabasta" },
+  "ST38": { code: "ST38", name: "Baroque Works", color: "Blue/Black", traits: "Baroque Works" }
 };
 
 const STARTER_DECK_COLORS = Object.fromEntries(
@@ -26957,9 +26959,45 @@ function normalizeSetCode(input) {
   return null;
 }
 
+// Starter Decks que no están en STARTER_DECKS_META: nombre oficial desde packs-data.js
+// (tools/update_packs.py, se regenera solo) y, si aún no está, el líder del mazo
+function getDynamicStarterDeckInfo(code) {
+  const packs = (typeof window !== 'undefined' && window.ONE_PIECE_PACKS) || {};
+  const label = code.replace(/^ST/, 'ST-');
+  const pack = Object.values(packs).find(p => p && p.label === label);
+  const leader = Object.values(ONE_PIECE_CARDS_DB).find(c =>
+    c && c.id && c.id.startsWith(code + '-') && !c.id.includes('_') && c.cardType === 'Leader');
+  if (!pack && !leader) return null;
+  return {
+    code,
+    name: pack ? pack.name : `${leader.color ? leader.color.toUpperCase() + ' ' : ''}${leader.name}`,
+    color: leader ? leader.color || '' : '',
+    traits: leader ? leader.traits || '' : ''
+  };
+}
+
 function getStarterDeckInfo(setCode) {
   const normalized = normalizeSetCode(setCode) || setCode;
-  return STARTER_DECKS_META[normalized] || null;
+  if (STARTER_DECKS_META[normalized]) return STARTER_DECKS_META[normalized];
+  return /^ST\d+$/.test(normalized || '') ? getDynamicStarterDeckInfo(normalized) : null;
+}
+
+// Lista completa de Starter Decks: los conocidos + los que aparezcan en packs-data.js
+// o en la base de datos sincronizada (punk-records), ordenados por número
+function getStarterDeckList() {
+  const codes = new Set(Object.keys(STARTER_DECKS_META));
+  const packs = (typeof window !== 'undefined' && window.ONE_PIECE_PACKS) || {};
+  Object.values(packs).forEach(p => {
+    const m = p && p.label && p.label.match(/^ST-(\d+)$/);
+    if (m) codes.add('ST' + m[1].padStart(2, '0'));
+  });
+  Object.keys(ONE_PIECE_CARDS_DB).forEach(id => {
+    const m = id.match(/^ST(\d+)-/);
+    if (m) codes.add('ST' + m[1].padStart(2, '0'));
+  });
+  return [...codes]
+    .sort((a, b) => parseInt(a.slice(2), 10) - parseInt(b.slice(2), 10))
+    .map(code => getStarterDeckInfo(code) || { code, name: '', color: '', traits: '' });
 }
 
 function getCardsBySet(setCodeQuery) {
@@ -28011,6 +28049,7 @@ if (typeof window !== 'undefined') {
   window.STARTER_DECKS_META = STARTER_DECKS_META;
   window.normalizeSetCode = normalizeSetCode;
   window.getStarterDeckInfo = getStarterDeckInfo;
+  window.getStarterDeckList = getStarterDeckList;
   window.getCardsBySet = getCardsBySet;
   window.findOrGenerateCard = findOrGenerateCard;
   window.findExistingCard = findExistingCard;
