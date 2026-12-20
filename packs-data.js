@@ -1,7 +1,7 @@
 // Nombre oficial y portada (versión inglesa) de cada sobre, por pack_id.
 // Generado automáticamente con tools/update_packs.py — no editar a mano.
 
-const ONE_PIECE_PACKS_META = {"source": "https://en.onepiece-cardgame.com/products/", "generatedAt": "2026-12-19T21:35:58"};
+const ONE_PIECE_PACKS_META = {"source": "https://en.onepiece-cardgame.com/products/", "generatedAt": "2026-12-20T05:29:54"};
 
 const ONE_PIECE_PACKS = {
   "569001": {"name": "Straw Hat Crew", "label": "ST-01", "cover": "https://en.onepiece-cardgame.com/renewal/images/products/decks/st01/img_item01.webp"},
